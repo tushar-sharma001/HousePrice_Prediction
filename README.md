@@ -62,4 +62,10 @@ The model is trained to predict house prices with reasonable accuracy. Performan
 - Deploy as a web app using Flask/Streamlit  
 - Add more real-world features  
 
-## 📁 Project Structure
+
+
+
+
+
+
+
